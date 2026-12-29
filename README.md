@@ -30,4 +30,4 @@ console.log(report.messages, report.gaps.length, report.median); // 6 3 4
 
 **Want the rest of the code?** Join [Web3 BD Hub](https://t.me/web3bdhub) by referral or email [info@onchainbureau.com](mailto:info@onchainbureau.com?subject=GitHub%20%2F%20whatsapp-chat-analyzer) to request access. Mention `whatsapp-chat-analyzer` and what you’re building.
 
-[Explore Wirebrain](https://wirebrain.onchainbureau.com/) · [All Onchain Bureau and Wirebrain projects](https://github.com/OnchainAlpha/onchain-bureau-demos)
+[Explore Wirebrain](https://wirebrain.onchainbureau.com/) · [Onchain Bureau](https://onchainbureau.com/) · [All Onchain Bureau and Wirebrain projects](https://github.com/OnchainAlpha/onchain-bureau-demos)
